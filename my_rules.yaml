@@ -115,9 +115,9 @@ proxy-groups:
   - {name: 🇺🇸美国TAG, <<: *speed, filter: '(?i)【TAG】.*(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|\bUS\b|\bUnited States\b|\bAmerica\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
   - {name: 🇸🇬狮城prpr, <<: *speed, filter: '(?i)【prpr】.*(新加坡|新|坡|狮城|\bSG\b|\bSingapore\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
   - {name: 🇸🇬狮城TAG, <<: *speed, filter: '(?i)【TAG】.*(新加坡|新|坡|狮城|\bSG\b|\bSingapore\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
-  - {name: 🇯🇵日本prpr, <<: *speed, filter: '(?i)【prpr】.*(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|\bJP\b|\bJapan\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
-  - {name: 🇯🇵日本TAG, <<: *speed, filter: '(?i)【TAG】.*(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|\bJP\b|\bJapan\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
-  - {name: 🇯🇵日本家宽TAG, <<: *speed, filter: '(?i)【TAG】.*(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|\bJP\b|\bJapan\b).*?(家宽|家庭|\bResidential\b)'}
+  - {name: 🇯🇵日本prpr, <<: *speed, filter: '(?i)【prpr】.*(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|港日|\bJP\b|\bJapan\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
+  - {name: 🇯🇵日本TAG, <<: *speed, filter: '(?i)【TAG】.*(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|港日|\bJP\b|\bJapan\b)', exclude-filter: "自建|家宽|家庭|游戏|星链|蜂窝|倍|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
+  - {name: 🇯🇵日本家宽TAG, <<: *speed, filter: '(?i)【TAG】.*(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|港日|\bJP\b|\bJapan\b).*?(家宽|家庭|\bResidential\b)'}
   - {name: 🇮🇳印度, <<: *speed, filter: '(?i)(印度|\bIndia\b|\bIN\b|\bIND\b)'}
   - {name: 🇵🇭菲律宾, <<: *speed, filter: '(?i)(菲律宾|\bPhilippines\b|\bPH\b|\bPHL\b)'}
   - {name: 🇹🇷土耳其, <<: *speed, filter: '(?i)(土耳其|\bTurkey\b|\bTR\b|\bTUR\b)'}
