@@ -9,6 +9,7 @@ payload:
   - DOMAIN-KEYWORD,hepsiburada
   - DOMAIN-SUFFIX,oyunfor.com
   - DOMAIN-KEYWORD,oyunfor
+  - DOMAIN-SUFFIX,paytr.com
   - DOMAIN-SUFFIX,isbank.com.tr
   - DOMAIN-SUFFIX,buysellvouchers.com
   - DOMAIN-KEYWORD,buysellvouchers
