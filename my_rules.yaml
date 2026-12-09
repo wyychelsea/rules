@@ -133,12 +133,10 @@ proxy-groups:
   
 # 规则匹配
 rules:
-  - PROCESS-NAME,tailscaled,DIRECT
-  - PROCESS-NAME,tailscale,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
   - RULE-SET,private_domain,DIRECT
   - RULE-SET,cloudflare_domain,DIRECT
-#  - RULE-SET,tailscale_domain,DIRECT
+  - RULE-SET,tailscale_domain,DIRECT
 #  - RULE-SET,GoogleVoice_classical,🎙️GoogleVoice
   - RULE-SET,WeChat_classical,DIRECT
 #  - RULE-SET,WorldCup_classical,⚽️世界杯
