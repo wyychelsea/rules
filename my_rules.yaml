@@ -58,8 +58,6 @@ dns:
   proxy-server-nameserver:
     - 223.5.5.5
     - 119.29.29.29
-  nameserver-policy:
-    - "+.ts.net": "tailscale://🚀默认代理"   # 为 Tailscale 的 MagicDNS 指定专用解析器
 
 # 测速公共模板
 speed: &speed {type: url-test, include-all: true, url: https://www.gstatic.com/generate_204, interval: 300, tolerance: 50, lazy: true}
