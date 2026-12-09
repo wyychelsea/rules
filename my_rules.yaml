@@ -133,6 +133,7 @@ proxy-groups:
   
 # 规则匹配
 rules:
+  - PROCESS-NAME,tailscaled,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
   - RULE-SET,private_domain,DIRECT
   - RULE-SET,cloudflare_domain,DIRECT
