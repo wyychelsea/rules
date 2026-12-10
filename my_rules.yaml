@@ -135,7 +135,7 @@ proxy-groups:
 rules:
   - RULE-SET,private_ip,DIRECT,no-resolve
   - RULE-SET,private_domain,DIRECT
-#  - RULE-SET,cloudflare_domain,DIRECT
+  - RULE-SET,cloudflare_domain,DIRECT
   - RULE-SET,tailscale_domain,DIRECT
 #  - RULE-SET,GoogleVoice_classical,🎙️GoogleVoice
   - RULE-SET,WeChat_classical,DIRECT
