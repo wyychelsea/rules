@@ -137,7 +137,7 @@ rules:
   - RULE-SET,private_domain,DIRECT
   - DOMAIN-SUFFIX,argotunnel.com,DIRECT
   - DOMAIN-SUFFIX,cftunnel.com,DIRECT
-  - RULE-SET,cloudflare_domain,DIRECT
+#  - RULE-SET,cloudflare_domain,DIRECT
   - RULE-SET,tailscale_domain,DIRECT
 #  - RULE-SET,GoogleVoice_classical,🎙️GoogleVoice
   - RULE-SET,WeChat_classical,DIRECT
