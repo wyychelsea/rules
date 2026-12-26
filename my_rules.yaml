@@ -106,8 +106,8 @@ proxy-groups:
   - {name: 🏠家宽高倍, type: select, include-all: true, filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
   - {name: ♻️nano, <<: *speed, filter: "nano"}
   - {name: 🦥懒人, <<: *speed, filter: "懒人", exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
-  - {name: 🇹🇼台湾prpr, <<: *speed, filter: '(?i)prpr.*(台湾|台北|台中|新北|彰化|台|\bCHT\b|\bHINET\b|\bTW\b|\bTaiwan\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
-  - {name: 🇹🇼台湾TAG, <<: *speed, filter: '(?i)TAG.*(台湾|台北|台中|新北|彰化|台|\bCHT\b|\bHINET\b|\bTW\b|\bTaiwan\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
+  - {name: 🇹🇼台湾prpr, <<: *speed, filter: '(?i)prpr.*(台湾|台北|台中|台南|新北|彰化|\bCHT\b|\bHINET\b|\bTW\b|\bTaiwan\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
+  - {name: 🇹🇼台湾TAG, <<: *speed, filter: '(?i)TAG.*(台湾|台北|台中|台南|新北|彰化|\bCHT\b|\bHINET\b|\bTW\b|\bTaiwan\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
   - {name: 🇭🇰香港prpr, <<: *speed, filter: '(?i)prpr.*(香港|深港|沪港|呼港|京港|\bHK\b|\bHong.*?Kong\b|\bHKT\b|\bHKBN\b|\bHGC\b|\bWTT\b|\bCMI\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
   - {name: 🇭🇰香港TAG, <<: *speed, filter: '(?i)TAG.*(香港|深港|沪港|呼港|京港|\bHK\b|\bHong.*?Kong\b|\bHKT\b|\bHKBN\b|\bHGC\b|\bWTT\b|\bCMI\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
   - {name: 🇺🇸美国prpr, <<: *speed, filter: '(?i)prpr.*(美国|沪美|深美|港美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|\bUS\b|\bUnited States\b|\bAmerica\b)', exclude-filter: '(?i)(自建|家宽|家庭|住宅|游戏|星链|蜂窝|倍|2\.0|2x|3\.0|3x|4\.0|4x|5\.0|5x|10\.0|10x|20\.0|20x)'}
@@ -127,7 +127,7 @@ proxy-groups:
 #  - {name: 🇳🇬自建尼日, type: select, include-all: true, filter: "自建尼日利亚", dialer-proxy: "♻️nano"}
   - {name: 🇳🇬自建尼日, type: select, include-all: true, filter: "自建尼日利亚"}
   - {name: 🇹🇼自建台湾, type: select, include-all: true, filter: "自建台湾"}
-#  - {name: 🔯故障转移, type: fallback, include-all: true, url: https://www.gstatic.com/generate_204, interval: 300, timeout: 5000, filter: "自建|TW|Taiwan|台湾|台北|台中|新北|彰化|CHT|HINET|台|美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|America", exclude-filter: "家宽|家庭|游戏|星链|蜂窝|倍|1.5x|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
+#  - {name: 🔯故障转移, type: fallback, include-all: true, url: https://www.gstatic.com/generate_204, interval: 300, timeout: 5000, filter: "自建|TW|Taiwan|台湾|台北|台中|台南|新北|彰化|CHT|HINET|台|美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|America", exclude-filter: "家宽|家庭|游戏|星链|蜂窝|倍|1.5x|2.0|2x|3.0|3x|4.0|4x|5.0|5x|10.0|10x|20.0|20x"}
   - {name: 🔯自建故转, type: fallback, url: https://www.gstatic.com/generate_204, interval: 300, timeout: 5000, proxies: [🇳🇬自建尼日, 🇹🇼台湾prpr, 🇹🇼台湾TAG]}
 
   
