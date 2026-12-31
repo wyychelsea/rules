@@ -65,7 +65,7 @@ speed: &speed {type: url-test, include-all: true, url: https://www.gstatic.com/g
 # 出站策略
 proxy-groups:
   - {name: 🚀默认代理,type: select, proxies: [🔯自建故转, 🇳🇬自建尼日, ♻️nano, 🦥懒人, 🇹🇼台湾prpr, 🇭🇰香港prpr, 🇺🇸美国prpr, 🇸🇬狮城prpr, 🇯🇵日本prpr, 🇹🇼台湾TAG, 🇭🇰香港TAG, 🇺🇸美国TAG, 🇸🇬狮城TAG, 🇯🇵日本TAG, 🏠家宽高倍, 📌手动, DIRECT]}
-  - {name: 🟢Spotify,type: select, proxies: [DIRECT, 🚀默认代理, 🇳🇬自建尼日, ♻️nano, 🦥懒人, 🇹🇼台湾prpr, 🇭🇰香港prpr, 🇺🇸美国prpr, 🇯🇵日本prpr, 🇹🇼台湾TAG, 🇭🇰香港TAG, 🇺🇸美国TAG, 🇯🇵日本TAG, 🏠家宽高倍, 📌手动, 🇦🇷阿根廷, 🇮🇳印度, 🇹🇷土耳其, 🇳🇬尼日利亚, 🇵🇭菲律宾, 🇱🇰斯里兰卡]}
+#  - {name: 🟢Spotify,type: select, proxies: [DIRECT, 🚀默认代理, 🇳🇬自建尼日, ♻️nano, 🦥懒人, 🇹🇼台湾prpr, 🇭🇰香港prpr, 🇺🇸美国prpr, 🇯🇵日本prpr, 🇹🇼台湾TAG, 🇭🇰香港TAG, 🇺🇸美国TAG, 🇯🇵日本TAG, 🏠家宽高倍, 📌手动, 🇦🇷阿根廷, 🇮🇳印度, 🇹🇷土耳其, 🇳🇬尼日利亚, 🇵🇭菲律宾, 🇱🇰斯里兰卡]}
   - {name: 🎥流媒体代理,type: select, proxies: [🚀默认代理, ♻️nano, 🦥懒人, 🇳🇬自建尼日, 🇹🇼台湾prpr, 🇭🇰香港prpr, 🇺🇸美国prpr, 🇸🇬狮城prpr, 🇯🇵日本prpr, 🇹🇼台湾TAG, 🇭🇰香港TAG, 🇺🇸美国TAG, 🇸🇬狮城TAG, 🇯🇵日本TAG, 🏠家宽高倍, 📌手动, 🇦🇷阿根廷, 🇮🇳印度, 🇹🇷土耳其, 🇳🇬尼日利亚]}
   - {name: 👾Twitch,type: select, proxies: [🎥流媒体代理, 🚀默认代理, 🇳🇬自建尼日, ♻️nano, 🦥懒人, 🇹🇼台湾prpr, 🇭🇰香港prpr, 🇺🇸美国prpr, 🇸🇬狮城prpr, 🇯🇵日本prpr, 📌手动]}
   - {name: ▶️YouTube,type: select, proxies: [🎥流媒体代理, 🚀默认代理, 🇳🇬自建尼日, ♻️nano, 🦥懒人, 🇹🇼台湾prpr, 🇭🇰香港prpr, 🇺🇸美国prpr, 🇸🇬狮城prpr, 🇯🇵日本prpr, 🇹🇼台湾TAG, 🇭🇰香港TAG, 🇺🇸美国TAG, 🇸🇬狮城TAG, 🇯🇵日本TAG, 🏠家宽高倍, 📌手动]}
@@ -148,7 +148,8 @@ rules:
   - RULE-SET,Fountain_classical,⛲喷泉
   - RULE-SET,Turkey_classical,🇹🇷土耳其网站
   - RULE-SET,Nigeria_classical,🇳🇬尼日利亚网站
-  - RULE-SET,spotify_domain,🟢Spotify
+  - RULE-SET,spotify_domain,DIRECT
+#  - RULE-SET,spotify_domain,🟢Spotify
   - RULE-SET,youtube_domain,▶️YouTube
   - RULE-SET,twitch_domain,👾Twitch
   - RULE-SET,kick_domain,🎮Kick
